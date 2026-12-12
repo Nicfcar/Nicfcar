@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:E8321E,50:FF6B2C,100:FFD23F&text=N%C3%8DCOLAS%20FREITAS&fontColor=0D1117&fontSize=48&fontAlignY=38&desc=//%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o%20%C2%B7%20IFCE&descAlignY=58&descSize=18" alt="banner" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFD23F&center=true&vCenter=true&width=640&lines=%3E+iniciando+perfil...;%3E+Vis%C3%A3o+Computacional+%2B+Machine+Learning;%3E+futuro(a)+pesquisador(a)+de+CC;%3E+aprendendo+tentando+de+novo+at%C3%A9+fixar" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFD23F&center=true&vCenter=true&width=640&lines=%3E+iniciando+perfil...;%3E+Vis%C3%A3o+Computacional+%2B+Machine+Learning;%3E+futuro+pesquisador+de+CC;%3E+aprendendo+tentando+de+novo+at%C3%A9+fixar" alt="typing" />
 
 <br/>
 
