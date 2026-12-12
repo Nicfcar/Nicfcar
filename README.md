@@ -7,6 +7,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/nicolas-freitas-40209b3b0"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=7B8CFF&labelColor=0D1117&color=7B8CFF" /></a>
+
 <img src="https://img.shields.io/badge/Fortaleza%20%7C%20CE-0D1117?style=for-the-badge&logo=googlemaps&logoColor=FF6B2C&color=FF6B2C" />
 <img src="https://img.shields.io/badge/status-online-0D1117?style=for-the-badge&logoColor=7FA650&color=7FA650" />
 
@@ -49,11 +50,7 @@ C / JAVA    ████░░░░░░  40%
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,html,css,java,c,git,github,linux,ubuntu,fedora,vscode,obsidian,notion&theme=dark" />
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=opencv,pytorch,tensorflow&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,js,html,css,java,c,git,github,linux,ubuntu,vscode,obsidian,opencv&theme=dark" />
 
 </div>
 
@@ -70,19 +67,16 @@ C / JAVA    ████░░░░░░  40%
 
 <img src="https://streak-stats.demolab.com?user=Nicfcar&hide_border=true&background=0D1117&ring=FF6B2C&fire=FFD23F&currStreakLabel=FFD23F&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=30363D&radius=10" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nicfcar&bg_color=0D1117&color=FF6B2C&line=FFD23F&point=FFFFFF&area=true&area_color=E8321E&hide_border=true&title_color=FFD23F" width="95%" />
-
 </div>
 
 <br/>
 
-## `// QUESTS (projetos)`
+## `// PROJETOS`
 
 <div align="center">
 
 <a href="https://github.com/Nicfcar/csv-health-analyzer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nicfcar&repo=csv-health-analyzer&hide_border=true&bg_color=0D1117&title_color=FF6B2C&text_color=E6EDF3&icon_color=FFD23F&border_radius=10" /></a>
+
 <a href="https://github.com/Nicfcar/bot-web-automation-py"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nicfcar&repo=bot-web-automation-py&hide_border=true&bg_color=0D1117&title_color=FF6B2C&text_color=E6EDF3&icon_color=FFD23F&border_radius=10" /></a>
 
 </div>
@@ -101,9 +95,9 @@ C / JAVA    ████░░░░░░  40%
 
 <br/>
 
-> *"Vai da tempo
-    Vai da certo
-    E vai ter festa!!!"*
+## `// Fim`
+
+> *"Vai da tempo, vai da certo, e vai ter festa!!!"*
 
 <br/>
 
