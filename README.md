@@ -42,7 +42,7 @@ WEB (JS)    █████░░░░░  50%
 C / JAVA    ████░░░░░░  40%
 ```
 
-<sub>(barras são autoavaliação, sobem conforme o XP 😉)</sub>
+<sub>(barras são autoavaliação, sobem conforme o XP)</sub>
 
 <br/>
 
