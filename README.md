@@ -46,7 +46,7 @@ C / JAVA    ████░░░░░░  40%
 
 <br/>
 
-## `// ARSENAL`
+## `// SKILLS`
 
 <div align="center">
 
