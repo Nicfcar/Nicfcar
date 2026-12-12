@@ -18,7 +18,7 @@
 ## `// PLAYER_STATUS`
 
 ```yaml
-nome:    Nícolas "Nico" Freitas
+nome:    Nícolas Freitas
 classe:  Estudante de Ciência da Computação (IFCE)
 foco:    Visão Computacional · Machine Learning
 sonho:   virar pesquisador e empurrar a fronteira da CC
